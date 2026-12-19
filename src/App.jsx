@@ -166,7 +166,22 @@ function Contact() {
           <p style={{ fontSize: 20, margin: '6px 0 24px' }}>{C.email} <button className="btn copy mono" onClick={copy}>{cp ? 'Copied ✓' : 'Copy'}</button></p>
           <div className="mono muted">Location</div><p style={{ margin: '6px 0 24px' }}>{C.city}</p>
           <div className="mono muted">Connect</div>
-          <div className="btns"><a className="btn" href={C.github} target="_blank" rel="noreferrer">GitHub</a><a className="btn" href={C.linkedin} target="_blank" rel="noreferrer">LinkedIn</a><a className="btn" href={C.instagram} target="_blank" rel="noreferrer">Instagram</a></div>
+          <div className="social-links">
+            {C.socials.map(s => (
+              <a
+                className="social-link"
+                key={s.name}
+                href={s.url}
+                target={s.url.startsWith('mailto:') ? undefined : '_blank'}
+                rel={s.url.startsWith('mailto:') ? undefined : 'noopener noreferrer'}
+                aria-label={`${s.name} profile`}
+              >
+                <span className="social-mark" aria-hidden="true">{s.mark}</span>
+                <span>{s.name}</span>
+                <span className="social-arrow" aria-hidden="true">↗</span>
+              </a>
+            ))}
+          </div>
         </div>
         <form onSubmit={send}>
           <label className="mono muted">Your name</label><input value={name} onChange={e => setName(e.target.value)} />

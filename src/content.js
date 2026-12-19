@@ -7,8 +7,17 @@ export const C = {
   tagline: 'I build fast, animated and useful web products, from first sketch to live link.',
   email: 'prashantsagar683@yahoo.com',
   github: 'https://github.com/prashantdev13',
-  linkedin: 'https://www.linkedin.com/',          // EDIT
-  instagram: 'https://www.instagram.com/',        // EDIT
+  linkedin: 'https://www.linkedin.com/in/prashantsagar13',
+  instagram: 'https://www.instagram.com/the.dev183/',
+  socials: [
+    { name: 'GitHub', url: 'https://github.com/prashantdev13', mark: 'GH' },
+    { name: 'LinkedIn', url: 'https://www.linkedin.com/in/prashantsagar13', mark: 'in' },
+    { name: 'Bluesky', url: 'https://bsky.app/profile/theprashantdev.bsky.social', mark: 'B' },
+    { name: 'Instagram', url: 'https://www.instagram.com/the.dev183/', mark: 'IG' },
+    { name: 'X', url: 'https://x.com/PrashantSa34513', mark: 'X' },
+    { name: 'Mastodon', url: 'https://mastodon.social/@Theprashantdev', mark: 'M' },
+    { name: 'Email', url: 'mailto:prashantsagar683@yahoo.com', mark: '@' },
+  ],
   heroStats: [['10+', 'Projects built'], ['3D', 'Web experiences'], ['2026', 'Open to work']], // EDIT
   marquee: ['WEB DEVELOPER', '3D CREATOR', 'REACT', 'THREE.JS', 'PRASHANT SAGAR'],
   about: 'I turn ideas into *fast*, *animated* and *useful* web products people actually enjoy using.',
