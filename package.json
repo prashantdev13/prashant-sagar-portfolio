@@ -1,0 +1,9 @@
+{
+  "name": "prashant-sagar-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite --host", "build": "vite build" },
+  "dependencies": { "three": "^0.160.0" },
+  "devDependencies": { "vite": "^5.4.0", "gh-pages": "^6.1.1" }
+}
