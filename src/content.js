@@ -26,161 +26,120 @@ export const C = {
   numbers: [[10, '+', 0, 'Projects built'], [3, '', 0, 'Years learning'], [5, '+', 0, 'Technologies'], [100, '%', 0, 'Effort every time']], // EDIT
   projects: [
     {
-        "name": "Tech Toolkit",
-        "sub": "A collection of useful developer tools",
-        "badge": "IN DEVELOPMENT",
-        "desc": "A React-based productivity and developer toolkit with useful utilities, project management and AI-assisted features.",
+        "name": "Prashant Sagar Portfolio",
+        "sub": "Personal developer portfolio",
+        "badge": "GITHUB REPOSITORY",
+        "desc": "Personal portfolio website repository.",
         "tech": [
+            "GitHub",
             "React",
-            "Vite",
-            "Tailwind CSS",
-            "Firebase"
-        ],
-        "url": "",
-        "grad": "linear-gradient(135deg,#102f55,#38bdf8 55%,#05070d)"
-    },
-    {
-        "name": "InkSpire",
-        "sub": "Ideas. Stories. Impact.",
-        "badge": "LIVE",
-        "desc": "A digital publication focused on AI, technology, business, creator economy and current affairs for global and Indian readers.",
-        "tech": [
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "GitHub Pages"
-        ],
-        "url": "https://kavinmusicc-code.github.io/inkspire/",
-        "linkLabel": "Live site",
-        "grad": "linear-gradient(135deg,#292929,#777 55%,#05070d)"
-    },
-    {
-        "name": "Harborline Enterprise",
-        "sub": "AI-powered invoice and bill extraction",
-        "badge": "IN DEVELOPMENT",
-        "desc": "A B2B SaaS concept for extracting structured information from invoices and bills, with a focus on accounting workflows.",
-        "tech": [
-            "AI",
-            "SaaS",
-            "React",
-            "API"
-        ],
-        "url": "",
-        "grad": "linear-gradient(135deg,#0f172a,#38bdf8 55%,#05070d)"
-    },
-    {
-        "name": "AgentForge AI",
-        "sub": "An AI agent application project",
-        "badge": "IN DEVELOPMENT",
-        "desc": "An AI-focused application project developed with web technologies and Android integration workflows.",
-        "tech": [
-            "React",
-            "Capacitor",
-            "AI",
-            "Android"
-        ],
-        "url": "",
-        "grad": "linear-gradient(135deg,#30205c,#9875ff 55%,#05070d)"
-    },
-    {
-        "name": "Sognivox",
-        "sub": "A creative animation and video brand",
-        "badge": "ACTIVE",
-        "desc": "A creative YouTube brand focused on animated storytelling, cartoon content and visual experiments.",
-        "tech": [
-            "YouTube",
-            "Animation",
-            "Branding",
-            "Creative"
-        ],
-        "url": "",
-        "grad": "linear-gradient(135deg,#492052,#ed83bb 55%,#05070d)"
-    },
-    {
-        "name": "3D Portfolio",
-        "sub": "This very website",
-        "badge": "LIVE",
-        "desc": "A dark animated portfolio with a Three.js particle portrait, scroll-driven text and interactive project cards, built and deployed using a phone terminal.",
-        "tech": [
-            "React",
-            "Three.js",
-            "Motion",
-            "Vite"
+            "Three.js"
         ],
         "url": "https://github.com/prashantdev13/prashant-sagar-portfolio",
-        "linkLabel": "GitHub",
+        "linkLabel": "View on GitHub",
         "grad": "linear-gradient(135deg,#0b3a52,#3de0ff 55%,#05070d)"
     },
     {
-        "name": "Pulse Shift",
-        "sub": "A responsive web application",
-        "badge": "COMPLETED",
-        "desc": "A web application developed using AI-assisted workflows, responsive layout practices and CLI-based deployment.",
+        "name": "AEGIS-27",
+        "sub": "Multi-agent research and workflow framework",
+        "badge": "GITHUB REPOSITORY",
+        "desc": "Terminal-first multi-agent research archive, global agent registry across regions and capabilities, and PowerShell pipeline framework built for low-memory environments with high-speed batch indexing and workflow orchestration.",
         "tech": [
-            "Web Development",
-            "Responsive Design",
-            "Git"
+            "Multi-Agent",
+            "PowerShell",
+            "Research"
         ],
-        "url": "",
+        "url": "https://github.com/prashantdev13/AEGIS-27",
+        "linkLabel": "View on GitHub",
+        "grad": "linear-gradient(135deg,#3d263f,#c084fc 55%,#05070d)"
+    },
+    {
+        "name": "AgentForge AI",
+        "sub": "GitHub project repository",
+        "badge": "GITHUB REPOSITORY",
+        "desc": "Explore the source code, documentation and development details in the official GitHub repository.",
+        "tech": [
+            "GitHub"
+        ],
+        "url": "https://github.com/prashantdev13/AgentForge-AI-",
+        "linkLabel": "View on GitHub",
+        "grad": "linear-gradient(135deg,#30205c,#9875ff 55%,#05070d)"
+    },
+    {
+        "name": "Prashant Dev",
+        "sub": "GitHub project repository",
+        "badge": "GITHUB REPOSITORY",
+        "desc": "Explore the source code and project details in the official GitHub repository.",
+        "tech": [
+            "GitHub"
+        ],
+        "url": "https://github.com/prashantdev13/prashant-dev",
+        "linkLabel": "View on GitHub",
         "grad": "linear-gradient(135deg,#123b42,#38d9bd 55%,#05070d)"
     },
     {
-        "name": "Short Snap",
-        "sub": "A compact web project",
-        "badge": "COMPLETED",
-        "desc": "A web project created through AI-assisted development and published using terminal-based Git workflows.",
+        "name": "AXON",
+        "sub": "B2B Agentic Core",
+        "badge": "GITHUB REPOSITORY",
+        "desc": "Axon B2B Agentic Core.",
         "tech": [
-            "Web Development",
-            "AI-assisted Coding",
-            "GitHub"
+            "AI",
+            "B2B",
+            "Agentic Systems"
         ],
-        "url": "",
+        "url": "https://github.com/prashantdev13/AXON-",
+        "linkLabel": "View on GitHub",
+        "grad": "linear-gradient(135deg,#143b55,#60a5fa 55%,#05070d)"
+    },
+    {
+        "name": "Short Snap",
+        "sub": "Pre-bin circular decision HUD",
+        "badge": "GITHUB REPOSITORY",
+        "desc": "Pre-bin circular decision HUD with reuse-first routing, mis-sort risk contrast, and HI/EN support.",
+        "tech": [
+            "Decision HUD",
+            "HI/EN"
+        ],
+        "url": "https://github.com/prashantdev13/short-snap",
+        "linkLabel": "View on GitHub",
         "grad": "linear-gradient(135deg,#542c16,#ffad65 55%,#05070d)"
     },
     {
         "name": "Crocodile Dash",
-        "sub": "A browser game project",
-        "badge": "COMPLETED",
-        "desc": "A game project built and published through AI-assisted development workflows.",
+        "sub": "GitHub project repository",
+        "badge": "GITHUB REPOSITORY",
+        "desc": "Explore the source code and project details in the official GitHub repository.",
         "tech": [
-            "Game Development",
-            "Web",
-            "itch.io"
+            "GitHub"
         ],
-        "url": "",
+        "url": "https://github.com/prashantdev13/Crocodile-Dash",
+        "linkLabel": "View on GitHub",
         "grad": "linear-gradient(135deg,#174b29,#8ad75c 55%,#05070d)"
     },
     {
-        "name": "AEGIS-27",
-        "sub": "An evolving web project",
-        "badge": "IN DEVELOPMENT",
-        "desc": "A web project under active development using AI-assisted workflows and Git/GitHub version control.",
+        "name": "Pulse Shift",
+        "sub": "GitHub project repository",
+        "badge": "GITHUB REPOSITORY",
+        "desc": "Explore the source code and project details in the official GitHub repository.",
         "tech": [
-            "Web Development",
-            "Git",
             "GitHub"
         ],
-        "url": "",
-        "grad": "linear-gradient(135deg,#3d263f,#c084fc 55%,#05070d)"
+        "url": "https://github.com/prashantdev13/pulse-shift",
+        "linkLabel": "View on GitHub",
+        "grad": "linear-gradient(135deg,#123b42,#38d9bd 55%,#05070d)"
     },
     {
-        "name": "AXON-",
-        "sub": "AI and B2B agent-routing concept",
-        "badge": "IN DEVELOPMENT",
-        "desc": "An AI and B2B agent-routing web project developed through AI-assisted workflows and terminal-based Git/GitHub deployment.",
+        "name": "GitHub Profile Repository",
+        "sub": "GitHub profile project",
+        "badge": "PROFILE REPOSITORY",
+        "desc": "The public repository associated with the prashantdev13 GitHub profile.",
         "tech": [
-            "AI",
-            "B2B",
-            "Web Development",
-            "GitHub"
+            "GitHub",
+            "Profile"
         ],
-        "url": "",
-        "grad": "linear-gradient(135deg,#143b55,#60a5fa 55%,#05070d)"
+        "url": "https://github.com/prashantdev13/prashantdev13",
+        "linkLabel": "View on GitHub",
+        "grad": "linear-gradient(135deg,#292929,#777 55%,#05070d)"
     }
 ],
-  skills: [ // EDIT from resume
-    ['Programming', 'Languages I write daily.', ['JavaScript', 'Python', 'HTML', 'CSS']],
-    ['Web', 'Interfaces that feel alive.', ['React', 'Vite', 'Motion', 'Three.js']],
-    ['Tools', 'How I ship.', ['Git', 'GitHub', 'Termux', 'Linux']],
-  ],
 }
