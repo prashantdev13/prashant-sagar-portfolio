@@ -142,4 +142,9 @@ export const C = {
         "grad": "linear-gradient(135deg,#292929,#777 55%,#05070d)"
     }
 ],
+  skills: [ // EDIT from resume
+    ['Programming', 'Languages I write daily.', ['JavaScript', 'Python', 'HTML', 'CSS']],
+    ['Web', 'Interfaces that feel alive.', ['React', 'Vite', 'Motion', 'Three.js']],
+    ['Tools', 'How I ship.', ['Git', 'GitHub', 'Termux', 'Linux']],
+  ],
 }
