@@ -82,7 +82,7 @@ function About() {
       <h2 className="abt">{ws.map((w, i) => <Word key={i} w={w} p={p} s={i / ws.length * .9} e={(i + 1) / ws.length * .9} />)}</h2>
       <div className="two">
         <Reveal><p className="muted">{C.bio}</p>
-          <div className="btns"><button className="btn p" onClick={() => go('contact')}>Let's talk <Arrow /></button><a className="btn" href={C.github} target="_blank" rel="noreferrer">GitHub</a></div></Reveal>
+          <div className="btns"><button className="btn p" onClick={() => go('contact')}>Let's talk <Arrow /></button><a className="btn" href={C.github} target="_blank" rel="noreferrer">GitHub</a><a className="btn" href="./resume.md" download="Prashant-Sagar-Resume.md">Download Resume ↓</a></div></Reveal>
         <Reveal d={.15} className="info">{C.info.map(([k, v]) => <div key={k}><div className="mono muted">{k}</div><div>{v}</div></div>)}</Reveal>
       </div>
     </div></section>
