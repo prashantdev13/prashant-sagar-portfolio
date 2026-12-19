@@ -118,7 +118,7 @@ function Projects() {
             <p className="ser" style={{ fontSize: 22 }}>{p.sub}</p>
             <p className="muted">{p.desc}</p>
             <div className="chips">{p.tech.map(t => <span key={t} className="chip">{t}</span>)}</div>
-            <div className="btns">{p.github ? <a className="btn p" href={p.github} target="_blank" rel="noreferrer">GitHub <Arrow /></a> : <span className="btn dis">Code private</span>}</div>
+            <div className="btns">{p.url ? <a className="btn p" href={p.url} target="_blank" rel="noreferrer">{p.linkLabel || "Open project"} <Arrow /></a> : <span className="btn dis">Link coming soon</span>}</div>
           </div>
           <div className="shot"><div className="bar"><b /><b /><b /><span className="mono">{p.name.toLowerCase()} · demo</span></div><div className="art" style={{ background: p.img ? `url(${p.img}) center/cover` : p.grad }} /></div>
         </article>))}
